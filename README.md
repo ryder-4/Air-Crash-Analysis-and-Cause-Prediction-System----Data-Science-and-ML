@@ -3,7 +3,7 @@
 This is a comprehensive data science project that covers the entire lifecycle—from raw data ingestion and complex cleaning to Natural Language Processing (NLP) and predictive modeling.
 To impress a recruiter, the README focuses on your ability to handle unstructured data, feature engineering, and multi-label classification.
 
-AeroGuard is an end-to-end data science project that analyzes over a century of global aviation accident data. The project leverages Natural Language Processing (NLP) and Machine Learning to quantify flight route risks and automatically classify the underlying causes of accidents from textual summaries.
+This is an end-to-end data science project that analyzes over a century of global aviation accident data. The project leverages Natural Language Processing (NLP) and Machine Learning to quantify flight route risks and automatically classify the underlying causes of accidents from textual summaries.
 
 ## Key Features
 
